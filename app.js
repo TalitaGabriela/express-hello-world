@@ -20,6 +20,22 @@ app.get('/tico', (req, res) => {
     res.send('teco')
 })
 
+app.get('/pokemons', (req, res) => {
+    const primeirosPokemonsDoAsh = [
+        'Pikachu',
+        'Caterpie',
+        'Pidgeotto',
+        'Bulbasaur',
+        'Charmander',
+        'Squirtle',
+        'Primeape',
+        'Muk',
+        'Krabby',
+        'Tauros',
+    ]
+    res.json(primeirosPokemonsDoAsh)
+})
+
 app.listen(port, () => console.log(`Example app listening on port ${port}!`));
 
 
