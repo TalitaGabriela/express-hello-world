@@ -53,7 +53,7 @@ app.get('/bug', (req, res) => {
 
 app.get('/piada', async (req, res) => {
     try {
-        const resposta = await fetch('https://official-joke-api.appspot.com/random_joke')
+        const resposta = await fetch('https://api.chucknorris.io/jokes/random')
         const piada = await resposta.json()
         res.json(piada)
     } catch (erro) {
