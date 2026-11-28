@@ -36,6 +36,15 @@ app.get('/pokemons', (req, res) => {
     res.json(primeirosPokemonsDoAsh)
 })
 
+app.post('/series', (req, res) => {
+    const seriadosFavoritos = [
+        'Lovely Runner (Adorável Corredora)',
+        'Crash Landing on You (Pousando no Amor)',
+        'While You Were Sleeping (Enquanto Você Dormia)',
+    ]
+    res.json(seriadosFavoritos)
+})
+
 app.listen(port, () => console.log(`Example app listening on port ${port}!`));
 
 
