@@ -12,6 +12,10 @@ app.get('/req', (req, res) => {
     res.send('Yo!')
 })
 
+app.get('/meunome', (req, res) => {
+    res.send('Meu nome é Talita Gabriela Del Poso Vilalva')
+})
+
 app.listen(port, () => console.log(`Example app listening on port ${port}!`));
 
 
