@@ -52,9 +52,13 @@ app.get('/bug', (req, res) => {
 })
 
 app.get('/piada', async (req, res) => {
-    const resposta = await fetch('https://official-joke-api.appspot.com/random_joke')
-    const piada = await resposta.json()
-    res.json(piada)
+    try {
+        const resposta = await fetch('https://official-joke-api.appspot.com/random_joke')
+        const piada = await resposta.json()
+        res.json(piada)
+    } catch (erro) {
+        res.status(502).json({ erro: 'Não foi possível consultar a API de piadas' })
+    }
 })
 
 app.listen(port, () => console.log(`Example app listening on port ${port}!`));
