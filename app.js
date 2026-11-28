@@ -45,6 +45,12 @@ app.post('/series', (req, res) => {
     res.json(seriadosFavoritos)
 })
 
+app.get('/bug', (req, res) => {
+    // simula um bug de produção: acesso a uma propriedade de algo indefinido
+    const usuarioInexistente = undefined
+    res.send(usuarioInexistente.nome)
+})
+
 app.listen(port, () => console.log(`Example app listening on port ${port}!`));
 
 
