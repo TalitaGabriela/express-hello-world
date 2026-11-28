@@ -51,6 +51,12 @@ app.get('/bug', (req, res) => {
     res.send(usuarioInexistente.nome)
 })
 
+app.get('/piada', async (req, res) => {
+    const resposta = await fetch('https://official-joke-api.appspot.com/random_joke')
+    const piada = await resposta.json()
+    res.json(piada)
+})
+
 app.listen(port, () => console.log(`Example app listening on port ${port}!`));
 
 
